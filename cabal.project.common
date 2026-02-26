@@ -1,4 +1,3 @@
 
-if !os(windows)
-    package *
-      Tests: True
+package *
+  Tests: True
