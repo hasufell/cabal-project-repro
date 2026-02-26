@@ -1,6 +1,8 @@
-import: cabal.project.common
-
 packages: ./cabal-project-repro.cabal
+
+if !os(windows)
+  package *
+    Tests: True
 
 package *
   Tests: False
