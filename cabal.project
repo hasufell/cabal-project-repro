@@ -1,0 +1,6 @@
+import: cabal.project.common
+
+packages: ./cabal-project-repro.cabal
+
+package *
+  Tests: False
